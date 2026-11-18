@@ -1,0 +1,12 @@
+matplotlib==3.10.3
+numpy
+opencv-python==4.11.0.86
+optuna
+pandas==2.3.0
+pillow==10.3.0
+requests==2.32.4
+scikit-image
+scikit-learn==1.7.0
+segment-anything-py==1.0.1
+torch==2.7.1
+torchvision==0.22.1
